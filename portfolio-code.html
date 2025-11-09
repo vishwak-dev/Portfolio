@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Vishwa Kanagaraj — Portfolio</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    :root {
+      --brand:#ff9800;
+      --dark:#222;
+    }
+    body {
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      padding-top: 70px;
+      background: #f7f7fb;
+      color: #1f2937;
+    }
+
+    .navbar-brand { font-weight:700; letter-spacing: .2px; }
+    header.hero {
+      background: linear-gradient(180deg, rgba(34,34,34,0.95), rgba(34,34,34,0.9));
+      color: #fff;
+      padding: 56px 0;
+    }
+    .hero .card {
+      border-radius: 12px;
+      box-shadow: 0 10px 30px rgba(16,24,40,0.08);
+    }
+    .profile-photo {
+      width: 160px;
+      height: 160px;
+      object-fit: cover;
+      border-radius: 12px;
+      border: 6px solid rgba(255,255,255,0.08);
+      background: #fff;
+    }
+
+    .skill-card { transition: transform .18s ease, background .18s ease, color .18s ease; cursor:default; }
+    .skill-card:hover { transform: translateY(-6px); box-shadow: 0 8px 24px rgba(16,24,40,0.08); }
+
+    .project-card:hover { transform: translateY(-6px); transition: transform .18s ease; box-shadow: 0 10px 30px rgba(16,24,40,0.06); }
+
+    footer {
+      background: var(--dark);
+      color: #fff;
+      padding: 18px 0;
+    }
+
+    /* responsive small tweaks */
+    @media (max-width: 575px) {
+      .profile-photo { width: 120px; height: 120px; }
+    }
+
+    /* smooth links */
+    html { scroll-behavior: smooth; }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand" href="#">VISHWA KANAGARAJ</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="nav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header class="hero">
+    <div class="container">
+      <div class="card p-4">
+        <div class="row align-items-center gx-4">
+          <div class="col-md-3 text-center">
+            <!-- Place vishwa.png in same folder as this HTML -->
+            <img src="vishwa.png" alt="Vishwa Kanagaraj" class="profile-photo mb-3">
+            <div class="text-muted small">Namakkal, Tamil Nadu, India</div>
+          </div>
+
+          <div class="col-md-9">
+            <h1 class="mb-1">Vishwa Kanagaraj</h1>
+            <div class="mb-2 text-warning fw-semibold">Technical Analyst & Assistant Technical Lead • Software Developer</div>
+            <p class="mb-2">
+              Proactive and detail-oriented Software Developer with experience in front-end and back-end development.
+              Skilled in building responsive web applications using HTML, CSS, JavaScript, PHP, MySQL and frameworks such as Laravel and CodeIgniter.
+              Currently working as Technical Analyst & Assistant Technical Lead at RH Infos. Passionate about solving real-world problems through technology and continuous learning.
+            </p>
+
+            <div class="d-flex flex-wrap gap-3">
+              <a class="btn btn-outline-light btn-sm" href="mailto:vishwakanagaraj25@gmail.com">vishwakanagaraj25@gmail.com</a>
+              <a class="btn btn-outline-light btn-sm" href="tel:+918508415594">+91 85084 15594</a>
+              <a class="btn btn-warning btn-sm" href="#projects">View Projects</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- About -->
+  <section id="about" class="container py-5">
+    <div class="row">
+      <div class="col-lg-8 mx-auto text-center">
+        <h2 class="mb-3">About Me</h2>
+        <p class="lead mb-0">
+          I build responsive, user-friendly web applications and have worked across the full stack — from UI and client-side interactions to server-side logic and database design.
+          I enjoy collaborating with teams, mentoring juniors, and continuously improving application performance and code quality.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="bg-light py-5">
+    <div class="container">
+      <h3 class="text-center mb-4">Technical Skills</h3>
+      <div class="row justify-content-center">
+        <div class="col-md-10">
+          <div class="row g-3">
+            <div class="col-6 col-md-3">
+              <div class="card skill-card p-3 text-center">HTML5</div>
+            </div>
+            <div class="col-6 col-md-3">
+              <div class="card skill-card p-3 text-center">CSS3</div>
+            </div>
+            <div class="col-6 col-md-3">
+              <div class="card skill-card p-3 text-center">JavaScript</div>
+            </div>
+            <div class="col-6 col-md-3">
+              <div class="card skill-card p-3 text-center">Bootstrap</div>
+            </div>
+            <div class="col-6 col-md-3">
+              <div class="card skill-card p-3 text-center">PHP</div>
+            </div>
+            <div class="col-6 col-md-3">
+              <div class="card skill-card p-3 text-center">Laravel</div>
+            </div>
+            <div class="col-6 col-md-3">
+              <div class="card skill-card p-3 text-center">CodeIgniter</div>
+            </div>
+            <div class="col-6 col-md-3">
+              <div class="card skill-card p-3 text-center">MySQL</div>
+            </div>
+            <div class="col-6 col-md-3">
+              <div class="card skill-card p-3 text-center">Git / GitHub</div>
+            </div>
+            <div class="col-6 col-md-3">
+              <div class="card skill-card p-3 text-center">VS Code</div>
+            </div>
+            <div class="col-6 col-md-3">
+              <div class="card skill-card p-3 text-center">Postman</div>
+            </div>
+            <div class="col-6 col-md-3">
+              <div class="card skill-card p-3 text-center">XAMPP</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="container py-5">
+    <h3 class="text-center mb-4">Projects</h3>
+
+    <div class="row g-4 justify-content-center">
+      <div class="col-md-8">
+        <div class="card project-card p-4">
+          <div class="d-flex align-items-start">
+            <div class="me-3">
+              <h5 class="mb-1">Health Care Management System</h5>
+              <div class="small text-muted mb-2">HTML • CSS • JavaScript • MySQL</div>
+              <p class="mb-2">
+                Designed and developed a healthcare management system to streamline patient data management.
+                Built a responsive UI and integrated secure database handling with MySQL. Led a 3-member team to deliver a fully functional web application ensuring data integrity.
+              </p>
+              <button class="btn btn-outline-primary btn-sm" onclick="alert('Project link coming soon!')">View Project</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Portfolio / Website project from resume -->
+      <div class="col-md-8">
+        <div class="card project-card p-4">
+          <div>
+            <h5 class="mb-1">Personal Portfolio / Website</h5>
+            <div class="small text-muted mb-2">HTML • CSS • Bootstrap • JavaScript</div>
+            <p class="mb-2">
+              A responsive personal portfolio that showcases projects, skills and contact details. Built using Bootstrap and modern HTML/CSS practices.
+            </p>
+            <button class="btn btn-outline-primary btn-sm" onclick="alert('Project link coming soon!')">View Project</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section id="experience" class="bg-white py-5">
+    <div class="container">
+      <h3 class="text-center mb-4">Work Experience</h3>
+
+      <div class="row justify-content-center">
+        <div class="col-md-10">
+          <div class="card p-4">
+            <h5 class="mb-1">RH Infos — Technical Analyst & Assistant Technical Lead</h5>
+            <div class="small text-muted mb-2">May 2024 – Present (also Trainee Intern Jan 2024 – May 2024)</div>
+            <ul>
+              <li>Developed and maintained responsive web applications using HTML, CSS, JavaScript, PHP and MySQL.</li>
+              <li>Collaborated with cross-functional teams to design and implement scalable solutions; led a small team and performed code reviews.</li>
+              <li>Integrated APIs and optimized DB performance; participated in agile sprints, debugging and deployments.</li>
+              <li>Mentored junior developers on project architecture and coding standards.</li>
+            </ul>
+            <strong>Key achievements:</strong>
+            <ul>
+              <li>Improved front-end performance by ~20% via CSS/JS optimizations.</li>
+              <li>Successfully migrated a legacy PHP project to Laravel.</li>
+            </ul>
+          </div>
+
+          <!-- Education -->
+          <div class="card p-4 mt-4">
+            <h5 class="mb-1">Education</h5>
+            <ul class="mb-0">
+              <li>MCA — KSR College of Engineering, Erode (2021–2023) — CGPA: 7.4</li>
+              <li>BCA — Sri Ramakrishna College of Arts and Science, Coimbatore (2018–2021) — CGPA: 6.9</li>
+              <li>HSC — Sowdambikaa Matric Hr. Sec. School, Trichy (2017–2018) — 61.9%</li>
+              <li>SSLC — Sri Mahabharathi Hr. Sec. School, Namakkal (2015–2016) — 81%</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="bg-light py-5">
+    <div class="container text-center">
+      <h3 class="mb-3">Contact Me</h3>
+      <p class="mb-1">Email: <a href="mailto:vishwakanagaraj25@gmail.com">vishwakanagaraj25@gmail.com</a></p>
+      <p class="mb-0">Phone: <a href="tel:+918508415594">+91 85084 15594</a></p>
+
+      <div class="mt-3">
+        <!-- Add real links here if available -->
+        <a class="btn btn-outline-dark btn-sm me-2" href="#" onclick="alert('Link not provided')">GitHub</a>
+        <a class="btn btn-outline-dark btn-sm" href="#" onclick="alert('Link not provided')">LinkedIn</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-center">
+    <div class="container">
+      <small>&copy; 2025 Vishwa Kanagaraj • Namakkal, Tamil Nadu</small>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    // add small interactivity: skill click
+    document.querySelectorAll('.skill-card').forEach(el => {
+      el.addEventListener('click', () => {
+        const t = el.innerText || 'skill';
+        alert(t + ' — practiced skill');
+      });
+    });
+  </script>
+</body>
+</html>
